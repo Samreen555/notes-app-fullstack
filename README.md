@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# cohort-10-mern-19642-samreen
+Cohort 10 — MERN (NodeJS+ReactJS) assignment for Samreen Farhat
+=======
 # Notes App – Full Stack Application
 
 A secure and responsive Notes Management System developed using React.js, Node.js, Express.js, and MySQL.
@@ -42,3 +46,4 @@ Configure environment variables and MySQL database, then start both applications
 
 ## Author
 Samreen Farhat
+>>>>>>> origin/main
