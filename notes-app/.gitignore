@@ -1,11 +1,22 @@
+# Dependencies
 node_modules/
+
+# Environment variables
 .env
-coverage/
+.env.*
+!.env.example
+
+# Build files
 dist/
-logs/
-.scannerwork/
+build/
+.vite/
+
+# Coverage
+coverage/
+
+# Logs
 *.log
+logs/
 
-backend/data/
-
-backend/data/
+# System files
+.DS_Store
